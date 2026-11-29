@@ -1,6 +1,6 @@
 {
   "$schema": "https://www.schemastore.org/powerpages.config.json",
-  "siteName": "pp-vue-spa",
+  "siteName": "pp-vue-code",
   "compiledPath": "dist",
   "defaultLandingPage": "index.html",
   "bundleFilePatterns": [

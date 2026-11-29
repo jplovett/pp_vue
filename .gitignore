@@ -13,3 +13,6 @@ dist-ssr/
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# Power Pages site metadata written by pac (site settings can hold secrets; repo is public)
+.powerpages-site/

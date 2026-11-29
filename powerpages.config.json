@@ -1,10 +1,11 @@
 {
+  "$schema": "https://www.schemastore.org/powerpages.config.json",
   "siteName": "pp-vue",
+  "compiledPath": "dist",
   "defaultLandingPage": "index.html",
-  "compiledPath": "./dist",
   "bundleFilePatterns": [
-    "assets/index-*.js",
-    "assets/chunk-*.js",
-    "assets/*.css"
+    "index-*.js",
+    "index-*.css",
+    "chunk-*.js"
   ]
 }

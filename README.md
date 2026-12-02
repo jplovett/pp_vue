@@ -2,6 +2,8 @@
 
 Vue 3 + Vite + TypeScript single-page app for Power Pages (personal environment).
 
+To set up Claude Code with the Power Pages plugin and the Dataverse MCP server, see [SETUP.md](SETUP.md).
+
 ## Get started
 
 ```bash
